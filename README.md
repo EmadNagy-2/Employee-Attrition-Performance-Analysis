@@ -1,4 +1,5 @@
-# Employee-Attrition-Performance-Analysis
+# Employee Attrition & Performance Analysis
+
 An interactive Power BI report analyzing hiring, attrition, performance, satisfaction and salary for **1,470 employees**. Built as the graduation project of the **DEPI** program (Junior Data Analyst track), in a team of four.
 
 ## Business Problem
@@ -27,19 +28,30 @@ Power BI · Power Query · DAX · Data Modeling
 ## Dashboard Preview
 
 ### HR Overview
-![HR Overview](Images/Screenshot%202026-12-05%20203859.png)
+![HR Overview](Images/Screenshot%202026-12-05%20204021.png)
 
 ### Employee Attrition Analysis
-![Employee Attrition Analysis](Images/Screenshot%202026-12-05%20203930.png)
+![Employee Attrition Analysis](Images/Screenshot%202026-12-05%20204034.png)
 
 ### Performance & Satisfaction
-![Performance and Satisfaction](Images/Screenshot%202026-12-05%20204021.png)
+![Performance and Satisfaction](Images/Screenshot%202026-12-05%20223716.png)
 
 ### Salary & Demographics
-![Salary and Demographics](Images/Screenshot%202026-12-05%20204034.png)
+![Salary and Demographics](Images/Screenshot%202026-12-05%20204059.png)
 
 ### Employee Details (drillthrough)
-![Employee Details](Images/Screenshot%202026-12-05%20204059.png)
+![Employee Details](Images/Screenshot%202026-12-05%20204134.png)
+
+## Data Model
+
+### Model diagram
+![Data model](Images/Screenshot%202026-12-05%20203859.png)
+
+### Relationships
+![Relationships](Images/Screenshot%202026-12-07%20152915.png)
+
+### Measures
+![Measures](Images/Screenshot%202026-12-05%20203930.png)
 
 ## Key Insights
 
