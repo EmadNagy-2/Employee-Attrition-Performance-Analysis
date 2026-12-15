@@ -1,7 +1,4 @@
 # Employee-Attrition-Performance-Analysis
-HR analytics dashboard (Employee &amp; Performance Rating) built with Power BI - DEPI graduation project
-# Employee Attrition & Performance Analysis
-
 An interactive Power BI report analyzing hiring, attrition, performance, satisfaction and salary for **1,470 employees**. Built as the graduation project of the **DEPI** program (Junior Data Analyst track), in a team of four.
 
 ## Business Problem
